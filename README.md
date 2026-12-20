@@ -17,10 +17,9 @@ hoher Kontrast, ein Schritt pro Bildschirm.
 
 Voraussetzung: Android 11 oder neuer.
 
-1. **APK holen.** Die neueste Version liegt unter *Releases* im Repository (Datei `Turbo.apk`).
-   Weil das Repository privat ist, braucht der Download eine GitHub-Anmeldung. Am einfachsten:
-   - am Computer herunterladen und per USB-Kabel in den Ordner „Download“ des Handys kopieren, oder
-   - am Handy im Browser bei GitHub anmelden und `Turbo.apk` direkt herunterladen.
+1. **APK holen.** Auf dem Handy im Browser diesen Link öffnen – er zeigt immer auf die neueste Version:
+   **https://github.com/anonym239/oma-turbo/releases/latest/download/Turbo.apk**
+   (Alternativ am Computer herunterladen und per USB-Kabel in den Ordner „Download“ des Handys kopieren.)
 2. **Datei öffnen.** Auf dem Handy die App „Dateien“ öffnen → „Downloads“ → `Turbo.apk` antippen.
 3. **Installieren erlauben.** Android fragt beim ersten Mal, ob diese App (Dateien oder Browser)
    Apps installieren darf: „Einstellungen“ → Schalter **„Dieser Quelle vertrauen“** einschalten → zurück.
