@@ -63,7 +63,10 @@ android {
         unitTests.isIncludeAndroidResources = true
         unitTests.all { test ->
             // Screenshots of the screens are only rendered on request: ./gradlew :app:testDebugUnitTest -Pscreenshots
-            if (!project.hasProperty("screenshots")) test.exclude("**/ScreenshotTest*")
+            if (!project.hasProperty("screenshots")) {
+                test.exclude("**/ScreenshotTest*")
+                test.failOnNoDiscoveredTests = false // the app module has no other unit tests yet
+            }
             test.systemProperty("turbo.screenshots", project.hasProperty("screenshots").toString())
             test.systemProperty("turbo.screenshotDir", rootProject.file("docs/screenshots").absolutePath)
         }
